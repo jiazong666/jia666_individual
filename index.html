@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小鹏 · 信息安全专业教师个人主页</title>
+  <meta name="description" content="小鹏，北辰理工大学网络空间安全学院教授，十二年深耕信息安全领域，主讲网络攻防技术、信息安全等级保护、数据安全与密码学。">
+  <meta name="theme-color" content="#030913">
+  <link rel="preload" as="image" href="images/teacher-portrait-4k.jpg" fetchpriority="high">
+  <script>
+    document.documentElement.classList.add('js');
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 全屏 3D 粒子流动背景 -->
+<canvas id="particleField" aria-hidden="true"></canvas>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="logo" href="#top" aria-label="小鹏个人主页 · 返回顶部">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3l7 3v5c0 4.4-2.9 8.1-7 10-4.1-1.9-7-5.6-7-10V6l7-3z"/>
+          <path d="M9.2 12.2l2 2 3.6-3.8"/>
+        </svg>
+      </span>
+      <span class="logo-text">
+        <strong>小鹏</strong>
+        <small>网络空间安全 · 教学与研究</small>
+      </span>
+    </a>
+
+    <nav class="nav-right" id="navMenu" aria-label="主导航">
+      <ul class="nav-links">
+        <li><a href="#about"><span>01</span>关于我</a></li>
+        <li><a href="#courses"><span>02</span>主讲课程</a></li>
+        <li><a href="#experience"><span>03</span>从业履历</a></li>
+        <li><a href="#stats"><span>04</span>成果概览</a></li>
+        <li><a href="#contact"><span>05</span>联系我</a></li>
+      </ul>
+      <a class="nav-cta" href="#contact">
+        <span>联系我</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span>北辰理工大学 · 网络空间安全学院</p>
+        <h1 class="hero-name">小鹏</h1>
+        <p class="hero-en">XIAO PENG · INFORMATION SECURITY</p>
+        <div class="hero-roles">
+          <span>教授</span>
+          <span>硕士生导师</span>
+          <span>信息安全专业负责人</span>
+        </div>
+        <p class="hero-tagline"><span class="hl">十二年</span>深耕信息安全，<br>让攻防原理走进课堂，把安全能力落到实战。</p>
+        <p class="hero-lead">从企业安全一线到高校讲台，长期专注网络攻防、等级保护与数据安全方向的教学、科研与社会服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">
+            <span>探索主讲课程</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#contact">与我联系</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <span class="orbit orbit-1" aria-hidden="true"></span>
+        <span class="orbit orbit-2" aria-hidden="true"></span>
+
+        <div class="portrait-card tilt">
+          <div class="portrait-frame">
+            <img src="images/teacher-portrait-4k.jpg" width="3072" height="4096" alt="小鹏教授在网络安全实验室的形象照" fetchpriority="high" decoding="async">
+            <div class="portrait-caption">
+              <div class="caption-name">
+                <strong>小鹏</strong>
+                <span>教授 · 硕士生导师</span>
+              </div>
+              <span class="caption-chip">信息安全</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="float-badge badge-years">
+          <span class="fb-num">12</span>
+          <span class="fb-text"><strong>年</strong><br>信息安全一线经验</span>
+        </div>
+
+        <div class="float-chip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-2.9 8.1-7 10-4.1-1.9-7-5.6-7-10V6l7-3z"/><path d="M9.2 12.2l2 2 3.6-3.8"/></svg>
+          <span>CISP · CISSP</span>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#about" aria-label="下一页：关于我">
+      <span class="scroll-cue-text"><small>NEXT</small><strong>下一页 · 关于我</strong></span>
+      <span class="scroll-arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </span>
+    </a>
+  </section>
+
+  <!-- 关于我 -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker"><i>01</i>PROFILE · 个人简介</span>
+        <h2 class="section-title">把一线攻防经验，<br><span class="grad">带进每一堂课。</span></h2>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-main panel reveal">
+          <p class="lead">我是小鹏，北辰理工大学网络空间安全学院教授、信息安全专业负责人，与信息安全结缘已有十二年。</p>
+          <p>十二年来，我先后在企业安全一线和高校讲台工作：做过等级保护测评、渗透测试与应急响应，也把那些真实项目里的经验、教训与判断，带回到课堂和实验室。</p>
+          <p>目前主讲《网络攻防技术》《信息安全等级保护》《数据安全与密码学》三门课程，坚持“以攻促防、以练促学”，把攻防靶场、企业案例与国家标准融入教学，让学生在真实问题中理解安全体系的运行逻辑。</p>
+          <p>做安全，技术是底座，责任是边界。我常对学生说：先学会像攻击者一样思考，再学会像防御者一样取舍——既要有发现问题的锐度，也要有守住底线的定力。</p>
+
+          <ul class="fact-strip">
+            <li><span>所在单位</span><strong>北辰理工大学</strong></li>
+            <li><span>职称职务</span><strong>教授 · 硕士生导师</strong></li>
+            <li><span>从业年限</span><strong class="accent">12 年</strong></li>
+          </ul>
+
+          <div class="about-tags" aria-label="专业资质">
+            <span>CISP 注册信息安全专业人员</span>
+            <span>CISSP 国际注册信息安全专家</span>
+            <span>等级保护测评师</span>
+          </div>
+        </div>
+
+        <aside class="about-side">
+          <div class="focus-card panel reveal">
+            <span class="mini-kicker">RESEARCH FOCUS</span>
+            <h3>深耕方向</h3>
+            <ul class="focus-list">
+              <li>
+                <span class="focus-no">01</span>
+                <div class="focus-info"><strong>网络攻防</strong><p>渗透测试 · 应急响应 · 靶场实战</p></div>
+              </li>
+              <li>
+                <span class="focus-no">02</span>
+                <div class="focus-info"><strong>等级保护</strong><p>等保 2.0 · 风险评估 · 合规测评</p></div>
+              </li>
+              <li>
+                <span class="focus-no">03</span>
+                <div class="focus-info"><strong>数据安全</strong><p>密码应用 · 数据脱敏 · 隐私保护</p></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="quote-card reveal">
+            <span class="quote-label">教学理念</span>
+            <p class="quote-main">以攻促防，以练促学。</p>
+            <p class="quote-sub">不教花哨的工具，只教可迁移的安全思维——让学生既懂攻击者如何想，也懂防御者该怎么做。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主讲课程 -->
+  <section class="section section-band" id="courses">
+    <div class="container courses-layout">
+      <div class="section-head courses-head reveal">
+        <span class="section-kicker"><i>02</i>TEACHING · 课堂教学</span>
+        <h2 class="section-title">主讲课程</h2>
+        <p class="section-sub">三门课程贯穿“攻—防—治”的完整链条，从对抗实战、合规治理到数据底层保护，帮助学生在真实场景中建立体系化安全能力。</p>
+        <div class="course-overview">
+          <div class="overview-item"><strong>120<small>学时</small></strong><span>课程总量</span></div>
+          <div class="overview-item"><strong>3<small>大方向</small></strong><span>攻防 · 合规 · 数据</span></div>
+        </div>
+      </div>
+
+      <div class="course-list">
+        <article class="course-card panel reveal">
+          <div class="course-media">
+            <img src="images/course-attack-4k.jpg" alt="网络安全攻防实战示意图：数字盾牌拦截红色攻击光流" width="3840" height="2160" loading="lazy" decoding="async">
+            <span class="course-no" aria-hidden="true">01</span>
+          </div>
+          <div class="course-body">
+            <div class="course-top">
+              <span class="course-meta">48 学时 · 理论讲授 + 靶场实战</span>
+              <span class="course-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </div>
+            <h3 class="course-title">网络攻防技术</h3>
+            <p class="course-desc">从信息收集、漏洞利用到权限提升与应急响应，在攻防靶场中还原真实对抗场景，帮助学生建立“以攻促防”的体系化安全思维。</p>
+            <ul class="course-tags">
+              <li>渗透测试</li>
+              <li>应急响应</li>
+              <li>靶场实战</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="course-card panel reveal">
+          <div class="course-media">
+            <img src="images/course-compliance-4k.jpg" alt="信息安全等级保护示意图：数据中心机房与多层防护盾牌" width="3840" height="2160" loading="lazy" decoding="async">
+            <span class="course-no" aria-hidden="true">02</span>
+          </div>
+          <div class="course-body">
+            <div class="course-top">
+              <span class="course-meta">32 学时 · 标准解读 + 测评实训</span>
+              <span class="course-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </div>
+            <h3 class="course-title">信息安全等级保护</h3>
+            <p class="course-desc">对标等保 2.0 标准，系统讲解定级备案、差距分析、整改建设与等级测评全流程，结合行业案例训练学生独立完成合规评估。</p>
+            <ul class="course-tags">
+              <li>等保 2.0</li>
+              <li>风险评估</li>
+              <li>合规测评</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="course-card panel reveal">
+          <div class="course-media">
+            <img src="images/course-crypto-4k.jpg" alt="数据安全与密码学示意图：发光的蜂窝数字挂锁与钥匙" width="3840" height="2160" loading="lazy" decoding="async">
+            <span class="course-no" aria-hidden="true">03</span>
+          </div>
+          <div class="course-body">
+            <div class="course-top">
+              <span class="course-meta">40 学时 · 原理精讲 + 场景分析</span>
+              <span class="course-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </div>
+            <h3 class="course-title">数据安全与密码学</h3>
+            <p class="course-desc">从密码学基础、密钥管理到数据分类分级与全生命周期防护，讲清加密、脱敏与可信计算等关键技术，以及它们在真实业务中的落地方式。</p>
+            <ul class="course-tags">
+              <li>密码应用</li>
+              <li>数据脱敏</li>
+              <li>隐私保护</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 从业履历 -->
+  <section class="section" id="experience">
+    <div class="container exp-layout">
+      <div class="section-head exp-head reveal">
+        <span class="section-kicker"><i>03</i>EXPERIENCE · 从业履历</span>
+        <h2 class="section-title">十二年，<br><span class="grad">一条清晰的安全主线</span></h2>
+        <p class="section-sub">从一线安全服务到高校专业建设，变的是岗位，不变的是对信息安全这件事的专注。</p>
+        <div class="exp-meter" aria-hidden="true">
+          <span class="exp-meter-label">2014 — NOW</span>
+          <span class="exp-meter-bar"><i></i></span>
+          <span class="exp-meter-note">12 YEARS IN SECURITY</span>
+        </div>
+      </div>
+
+      <div class="exp-rail">
+        <article class="exp-item panel reveal">
+          <div class="exp-top">
+            <span class="exp-year">2014 — 2018</span>
+            <span class="exp-stage">企业安全一线</span>
+          </div>
+          <h3>星盾安全 · 安全服务工程师</h3>
+          <p>负责等级保护测评、渗透测试与应急响应，累计参与 60 余家政企单位的安全评估与整改工作。</p>
+        </article>
+
+        <article class="exp-item panel reveal">
+          <div class="exp-top">
+            <span class="exp-year">2018 — 2021</span>
+            <span class="exp-stage">走上高校讲台</span>
+          </div>
+          <h3>北辰理工大学 · 讲师</h3>
+          <p>主讲网络攻防与信息安全核心课程，牵头建设攻防靶场实验室，把一线项目经验转化为教学案例。</p>
+        </article>
+
+        <article class="exp-item panel reveal">
+          <div class="exp-top">
+            <span class="exp-year">2021 — 2024</span>
+            <span class="exp-stage">教学科研并重</span>
+          </div>
+          <h3>北辰理工大学 · 副教授</h3>
+          <p>主持省部级教研项目 4 项，持续改进“课赛训”一体化教学模式，指导学生获省级以上学科竞赛奖项 20 余项。</p>
+        </article>
+
+        <article class="exp-item panel reveal">
+          <div class="exp-top">
+            <span class="exp-year">2024 — 至今</span>
+            <span class="exp-stage">专业建设</span>
+          </div>
+          <h3>北辰理工大学 · 教授 · 专业负责人</h3>
+          <p>统筹信息安全专业人才培养方案与课程体系建设，推动校企联合实训、实战课程共建与产教融合。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成果数据 -->
+  <section class="section" id="stats">
+    <div class="container">
+      <div class="stats-panel reveal">
+        <div class="stats-head">
+          <span class="section-kicker"><i>04</i>ACHIEVEMENTS · 成果概览</span>
+          <h2 class="section-title">数据背后，<span class="grad">是持续投入</span></h2>
+          <p class="section-sub">十二年的课堂、靶场与项目现场，沉淀为可被检验的教学与科研成果。</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-value"><span class="stat-num" data-target="12">0</span><span class="stat-unit">年</span></div>
+            <span class="stat-label">深耕信息安全</span>
+          </div>
+          <div class="stat">
+            <div class="stat-value"><span class="stat-num" data-target="800">0</span><span class="stat-unit">+</span></div>
+            <span class="stat-label">培养专业学生</span>
+          </div>
+          <div class="stat">
+            <div class="stat-value"><span class="stat-num" data-target="30">0</span><span class="stat-unit">+</span></div>
+            <span class="stat-label">主持及参与安全项目</span>
+          </div>
+          <div class="stat">
+            <div class="stat-value"><span class="stat-num" data-target="25">0</span><span class="stat-unit">篇</span></div>
+            <span class="stat-label">发表学术论文</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系方式 -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-shell reveal">
+        <div class="contact-main">
+          <span class="section-kicker"><i>05</i>CONTACT · 联系方式</span>
+          <h2 class="section-title">欢迎与我联系</h2>
+          <p class="section-sub">无论是课程学习、竞赛指导、毕业设计，还是校企合作与安全培训，都欢迎来信交流。</p>
+
+          <div class="contact-email-row">
+            <a class="contact-email" href="mailto:xiaopeng@bclu.edu.cn">xiaopeng@bclu.edu.cn</a>
+            <button class="copy-btn" id="copyEmail" type="button" data-email="xiaopeng@bclu.edu.cn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>复制邮箱</span>
+            </button>
+          </div>
+
+          <p class="contact-note"><span class="note-dot" aria-hidden="true"></span>课程咨询或毕设指导，请在邮件主题中注明「姓名 + 事由」，我会尽快回复。</p>
+        </div>
+
+        <ul class="contact-side">
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11.2A7 7 0 0 0 5 9.8C5 15.4 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.6"/></svg>
+            </span>
+            <div class="contact-info"><span>办公地点</span><strong>北辰理工大学 · 明德楼 B-512</strong></div>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 20V9l7-4.5L19 9v11"/><path d="M9.5 20v-5h5v5M8.5 11.5h.01M15.5 11.5h.01"/></svg>
+            </span>
+            <div class="contact-info"><span>所在单位</span><strong>北辰理工大学 · 网络空间安全学院</strong></div>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.2 2"/></svg>
+            </span>
+            <div class="contact-info"><span>答疑时间</span><strong>每周三、周五 14:00 – 17:00</strong></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand"><strong>小鹏</strong><span>北辰理工大学 · 网络空间安全学院</span></div>
+    <p class="footer-motto">以攻促防 · 以练促学 · 守护数字世界</p>
+    <p class="footer-copy">© 2026 小鹏 个人教学与研究主页</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
